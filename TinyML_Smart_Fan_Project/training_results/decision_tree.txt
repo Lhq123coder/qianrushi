@@ -1,0 +1,34 @@
+|--- temperature <= 27.029
+|   |--- light <= 349.942
+|   |   |--- activity <= 28.923
+|   |   |   |--- temperature <= 24.782
+|   |   |   |   |--- class: sleep counts=[131, 0, 0, 0]
+|   |   |   |--- temperature >  24.782
+|   |   |   |   |--- class: eco counts=[0, 7, 3, 0]
+|   |   |--- activity >  28.923
+|   |   |   |--- activity <= 57.779
+|   |   |   |   |--- class: eco counts=[1, 32, 6, 2]
+|   |   |   |--- activity >  57.779
+|   |   |   |   |--- class: comfort counts=[0, 0, 13, 8]
+|   |--- light >  349.942
+|   |   |--- humidity <= 64.339
+|   |   |   |--- activity <= 59.743
+|   |   |   |   |--- class: eco counts=[0, 100, 0, 0]
+|   |   |   |--- activity >  59.743
+|   |   |   |   |--- class: comfort counts=[0, 0, 19, 6]
+|   |   |--- humidity >  64.339
+|   |   |   |--- humidity <= 76.188
+|   |   |   |   |--- class: comfort counts=[0, 0, 33, 3]
+|   |   |   |--- humidity >  76.188
+|   |   |   |   |--- class: turbo counts=[0, 0, 0, 15]
+|--- temperature >  27.029
+|   |--- temperature <= 30.916
+|   |   |--- activity <= 81.700
+|   |   |   |--- humidity <= 74.767
+|   |   |   |   |--- class: comfort counts=[0, 0, 65, 0]
+|   |   |   |--- humidity >  74.767
+|   |   |   |   |--- class: turbo counts=[0, 0, 0, 9]
+|   |   |--- activity >  81.700
+|   |   |   |--- class: turbo counts=[0, 0, 0, 18]
+|   |--- temperature >  30.916
+|   |   |--- class: turbo counts=[0, 0, 0, 69]

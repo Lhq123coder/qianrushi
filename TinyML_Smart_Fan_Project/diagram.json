@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "author": "Liu Hanqing",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": -5,
+      "left": -40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potTemp",
+      "top": -130,
+      "left": 320,
+      "attrs": {
+        "value": "25"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potHumidity",
+      "top": 0,
+      "left": 320,
+      "attrs": {
+        "value": "45"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potLight",
+      "top": 130,
+      "left": 320,
+      "attrs": {
+        "value": "60"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potActivity",
+      "top": 260,
+      "left": 320,
+      "attrs": {
+        "value": "35"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledSleep",
+      "top": -130,
+      "left": -230,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledEco",
+      "top": -70,
+      "left": -230,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledComfort",
+      "top": -10,
+      "left": -230,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledTurbo",
+      "top": 50,
+      "left": -230,
+      "attrs": {
+        "color": "red"
+      }
+    }
+  ],
+  "connections": [
+    [ "potTemp:VCC", "esp:3V3", "red", [] ],
+    [ "potTemp:GND", "esp:GND", "black", [] ],
+    [ "potTemp:SIG", "esp:D34", "green", [] ],
+
+    [ "potHumidity:VCC", "esp:3V3", "red", [] ],
+    [ "potHumidity:GND", "esp:GND", "black", [] ],
+    [ "potHumidity:SIG", "esp:D35", "green", [] ],
+
+    [ "potLight:VCC", "esp:3V3", "red", [] ],
+    [ "potLight:GND", "esp:GND", "black", [] ],
+    [ "potLight:SIG", "esp:D32", "green", [] ],
+
+    [ "potActivity:VCC", "esp:3V3", "red", [] ],
+    [ "potActivity:GND", "esp:GND", "black", [] ],
+    [ "potActivity:SIG", "esp:D33", "green", [] ],
+
+    [ "esp:D18", "ledSleep:A", "blue", [] ],
+    [ "ledSleep:C", "esp:GND", "black", [] ],
+
+    [ "esp:D19", "ledEco:A", "green", [] ],
+    [ "ledEco:C", "esp:GND", "black", [] ],
+
+    [ "esp:D21", "ledComfort:A", "yellow", [] ],
+    [ "ledComfort:C", "esp:GND", "black", [] ],
+
+    [ "esp:D22", "ledTurbo:A", "red", [] ],
+    [ "ledTurbo:C", "esp:GND", "black", [] ]
+  ]
+}

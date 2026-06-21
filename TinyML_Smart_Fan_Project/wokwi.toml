@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+firmware = "flasher_args.json"
+elf = ".pio/build/esp32dev/firmware.elf"
+
+[board]
+type = "esp32dev"
+
+[serial]
+enabled = true

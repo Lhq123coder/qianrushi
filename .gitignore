@@ -1,0 +1,16 @@
+.DS_Store
+.claude/
+
+# PlatformIO local build/dependency caches
+**/.pio/
+**/.pio-core/
+
+# Local editor/cache files
+**/.vscode/c_cpp_properties.json
+**/.vscode/launch.json
+**/.vscode/ipch/
+**/.vscode/.browse.c_cpp.db*
+
+# Unrelated local lab scratch files
+Lab1_实验报告.md
+image.png
